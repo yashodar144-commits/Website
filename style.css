@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color:navy;
+    color: white;
+    padding:3px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+nav ul{
+    display:flex ;
+    list-style: none;
+    gap: 20px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.hero{
+    background-color: #faf9fa;
+    text-align: center;
+    padding-top: 50px;
+}
+.hero h1{
+    font-size: 40px;
+    font-weight: 700;
+}
+.btn{
+    display: inline-block;
+    background-color: navy;
+    color:white;
+    padding:15px 25px;
+    margin-top: 20px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 20px;
+}
+.btn:hover{
+    opacity: 2;
+}
+.section{
+    padding: 60px 20px;
+    text-align: center;
+    line-height: 1.6;
+}
+#courses{
+    background-color: white;
+    padding-left: 50px;
+
+}
+.course-container{
+    display: flex;
+   
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+.card{
+   padding: 20px;
+   background-color: beige;
+   border-radius: 8px;
+   box-shadow: 0 2px 5px black; 
+}
+.contact-form{
+    text-align: left;
+    margin: auto;
+    max-width: 500px;
+}
+.contact-form input,.contact-form textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+footer{
+    background-color: #0b6efb;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+    text-align: center;
+}
